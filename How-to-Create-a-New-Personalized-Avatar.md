@@ -5,7 +5,7 @@ Set up a new character from [Character Creator](https://www.reallusion.com/chara
 # Requirements
 
 * Unity Editor  
-* [Character Creator 4 license](https://www.reallusion.com/character-creator/)  
+* [Character Creator 4 or 5 license](https://www.reallusion.com/character-creator/)  
   * Package with appropriate assets  
   * Headshot Pro license  
   * Photo of a participant
