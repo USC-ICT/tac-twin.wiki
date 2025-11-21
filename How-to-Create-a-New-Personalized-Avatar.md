@@ -24,7 +24,7 @@ Set up a new character from [Character Creator](https://www.reallusion.com/chara
      1. Use *Delight* Face Mask to remove highlight on the character’s face  
      2. There may be visual artifacts if the participant is wearing eye makeup. Test different Eyelid Mask to remove artifacts and apply makeup assets to restore the makeup.  
 4. Apply clothing and skin assets as needed  
-   * NOTE: Ensure any custom assets are placed in the following local folder on your Windows machine: C:\Users\Public\Documents\Reallusion\Reallusion Custom\Cloth\Others
+   * NOTE: Ensure any custom cloth assets are placed in the following local folder on your Windows machine, C:\Users\Public\Documents\Reallusion\Reallusion Custom\Cloth\Others and for accessories, C:\Users\Public\Documents\Reallusion\Reallusion Custom\Accessory\Others
    * This includes Clothing, Accessory and Hair assets.
 5. As appropriate, select the clothing assets in the *Scene* tab, and then enable *Smooth Mesh* in the *Modify* tab to improve appearance.  
 6. Set FacialProfileEditor/Viseme setting to *1:1 Direct*  
