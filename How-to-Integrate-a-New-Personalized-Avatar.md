@@ -16,7 +16,7 @@ Leverage the TAC-Twin framework for rapid personalized avatars to set up a custo
    * Ensure *Bake Separate Prefab* selected
 4. Click *Build Materials* button
 5. Once complete, select the custom avatar prefab
-   * Add Portrait Texture component from inside the Inspector
+   * Add Portrait Texture component from inside the Inspector (Note, first add the image to the avatar parent folder, not its Prefabs folder) 
    * Drag photo used to create CC avatar to Portrait field  
 <img width="596" height="94" alt="image" src="https://github.com/user-attachments/assets/a9d32f10-271d-4675-8beb-19d1042239b6" />
 
@@ -25,6 +25,7 @@ Leverage the TAC-Twin framework for rapid personalized avatars to set up a custo
 8. In the Addressables Groups listing, right click the custom avatar prefab entry -> Simplify Addressable Names
    * Create a custom label for the avatar
    * Assign CC_Character and custom avatar labels to the prefab.
+   * Modify the grouping to CC_Characters, if listed in CC_CharactersBundled (Default)
 9. Ride menu -> Addressables -> Configure Prefabs
 10. Ride menu -> Addressables -> Generate Portrait Prefabs
 11. Ride -> Addressables -> Build and Sync -> Build Addressables
